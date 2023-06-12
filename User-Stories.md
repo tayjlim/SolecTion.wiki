@@ -55,6 +55,35 @@ As a logged in user, I want to be able to delete my Items by clicking a Delete b
 When I'm on the  /items/:id, or /users/:id/items pages:
 I can click "Delete" to permanently delete a items I have posted.
 
+# Reviews
+Create Reviews
+As a logged in user, I want to be able to post new FauxTweets.
+When I'm on the /:item-id page:
+I can write and submit a new Review.
+So that I can share my thoughts on that specific Item
+
+Viewing Reviews
+As a logged in or logged out user, I want to be able to view a selection of the most recent Reviews.
+
+
+When I'm on the /items/:id page:
+I can view the content of the Item for sale, as well as the associated reviews for that specific Item
+So that I can read and interact with the thoughts and Items with others, and add my own thoughts in the reviews.
+
+Updating Reviews
+As a logged in user, I want to be able to edit my Reviews by clicking an Edit button associated with the Item anywhere that 
+review appears.
+
+When I'm on the /Home, /Items/:id
+I can click "Edit" to make permanent changes to reviews I have posted.
+So that I can fix any errors I make in my reviews.
+
+Deleting FauxTweets
+As a logged in user, I want to be able to delete my Items by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
+
+When I'm on the  /items/:id, or /users/:id/items pages:
+I can click "Delete" to permanently delete a review I have posted.
+
 Items ------ (CRUD)
 Users can create items for sale
 Items will be displayed
