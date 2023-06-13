@@ -5,7 +5,7 @@
 ![](https://cdn.discordapp.com/attachments/1117931108747722862/1118244240732979351/Screenshot_2023-06-12_at_4.42.03_PM.png)
 
 # Home Page
-![](https://cdn.discordapp.com/attachments/1117931108747722862/1118244962732089384/Screenshot_2023-06-12_at_4.43.02_PM.png)
+![](https://cdn.discordapp.com/attachments/1117931108747722862/1118264813928337518/Screenshot_2023-06-13_at_12.45.00_PM.png)
 
 # Item Page
 ![](https://cdn.discordapp.com/attachments/1117931108747722862/1118263959909302385/Screenshot_2023-06-13_at_12.41.14_PM.png)
