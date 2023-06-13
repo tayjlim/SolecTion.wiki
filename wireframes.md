@@ -8,7 +8,7 @@
 ![](https://cdn.discordapp.com/attachments/1117931108747722862/1118244962732089384/Screenshot_2023-06-12_at_4.43.02_PM.png)
 
 # Item Page
-![](https://cdn.discordapp.com/attachments/1117931108747722862/1118244801867960329/Screenshot_2023-06-13_at_11.25.24_AM.png)
+![](https://cdn.discordapp.com/attachments/1117931108747722862/1118263959909302385/Screenshot_2023-06-13_at_12.41.14_PM.png)
 
 # On Feet Reviews 
 ![](https://cdn.discordapp.com/attachments/1117931108747722862/1118244241592811642/Screenshot_2023-06-13_at_11.04.51_AM.png)
